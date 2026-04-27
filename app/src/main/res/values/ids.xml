@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="menuAlerts" type="id" />
+    <item name="menuFeedback" type="id" />
+    <item name="menuAbout" type="id" />
+    <item name="drawerLayout" type="id" />
+    <item name="tvRegister" type="id" />
+    <item name="tvForgot" type="id" />
+    <item name="etEmail" type="id" />
+    <item name="etPhone" type="id" />
+    <item name="btnRegister" type="id" />
+    <item name="tvError" type="id" />
+    <item name="etPassword" type="id" />
+    <item name="btnSend" type="id" />
+    <item name="reportsContainer" type="id" />
+    <item name="tvInfo" type="id" />
+    <item name="tvResend" type="id" />
+    <item name="tvPhone" type="id" />
+    <item name="profileIcon" type="id" />
+</resources>

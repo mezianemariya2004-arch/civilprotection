@@ -1,0 +1,13 @@
+<resources>
+
+    <color name="red">#D32F2F</color>
+    <color name="red_dark">#B71C1C</color>
+    <color name="redlight">#EF5350</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F5F5F5</color>
+    <color name="text_dark">#212121</color>
+
+    <color name="redLight">#FFEBEE</color>
+
+</resources>

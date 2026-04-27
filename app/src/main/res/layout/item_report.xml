@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginBottom="14dp"
+    android:elevation="6dp"
+    android:backgroundTint="#FFFFFF"
+    app:cardCornerRadius="18dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Status Badge -->
+        <TextView
+            android:id="@+id/reportStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PENDING"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:layout_alignParentEnd="true"
+            android:background="@drawable/status_badge_bg"/>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/reportTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#E53935"
+            android:layout_marginEnd="80dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/reportDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#555"
+            android:layout_below="@id/reportTitle"
+            android:layout_marginTop="6dp"/>
+
+        <!-- Location -->
+        <TextView
+            android:id="@+id/reportLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#888"
+            android:layout_below="@id/reportDesc"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Image -->
+        <ImageView
+            android:id="@+id/reportImage"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_below="@id/reportLocation"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#EEEEEE"
+            android:layout_below="@id/reportImage"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Action -->
+        <TextView
+            android:id="@+id/viewDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View details →"
+            android:textColor="#E53935"
+            android:textStyle="bold"
+            android:layout_below="@id/reportImage"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="10dp"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,12 @@
+package com.example.civilprotection
+
+import android.os.Bundle
+import androidx.appcompat.app.AppCompatActivity
+
+class AlertsActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_alerts)
+    }
+}

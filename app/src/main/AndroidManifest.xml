@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.civilprotection">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <application
+        android:hardwareAccelerated="true"
+        android:allowBackup="true"
+        android:label="CivilProtection"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <meta-data
+            android:name="org.osmdroid.config"
+            android:value="osmdroid"/>
+
+        <activity
+            android:name="com.example.civilprotection.LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <activity android:name=".NewReportActivity"/>
+        <activity android:name=".RegisterActivity"/>
+        <activity android:name=".DashboardActivity"/>
+        <activity android:name=".ConfirmationActivity"/>
+        <activity android:name=".ForgotPasswordActivity"/>
+        <activity android:name=".MyReportsActivity"/>
+        <activity android:name=".MyProfileActivity"/>
+        <activity android:name=".UnitsActivity"/>
+        <activity android:name=".FeedbackActivity"/>
+        <activity android:name=".AboutActivity"/>
+        <activity android:name=".ContactUsActivity"/>
+        <activity android:name=".AlertsActivity"/>
+        <activity android:name=".AdminCloseReportActivity"/>
+        <activity android:name=".ReportDetailsActivity"/>
+
+    </application>
+
+</manifest>
